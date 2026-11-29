@@ -8,12 +8,18 @@ The application demonstrates CPU and disk scheduling algorithms through interact
 Requirements
 Java Development Kit (JDK) 21 or later
 
-How to Run
-1. Make sure Java is installed.
-2. Open the project folder.
-3. Run the executable JAR:
+How to Run:
 
-You may double-click the JAR file if Java is properly configured in order to launch the program.
+1. Make sure Java (JDK 21 or later) is installed on your computer.
+2. Open the project folder containing the executable JAR.
+3. Double-click the JAR file to launch the application.
+
+If double-clicking does not launch the application:
+
+1. Open a terminal window in the project folder.
+2. Execute the following command:
+
+java -jar "Bituin ng KDlmn Scheduling Simulator.jar"
 
 Source Code
 The /src/ folder contains the Java source files organized by package.
