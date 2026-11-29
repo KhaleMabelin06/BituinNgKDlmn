@@ -1,0 +1,17 @@
+# Compiled Java files
+*.class
+bin/
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+
+# Temporary files
+*.log
+*.tmp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
